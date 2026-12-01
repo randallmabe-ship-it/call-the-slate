@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:48:20.970370+00:00",
+  "updatedAt": "2026-12-01T04:30:01.664972+00:00",
   "results": [
     {
       "gameId": "GB-LAR",
@@ -120,6 +120,14 @@
       "homeScore": 13,
       "source": "https://www.clevelandbrowns.com/schedule/2026/",
       "verifiedAt": "2026-11-30T04:48:20.970370+00:00"
+    },
+    {
+      "gameId": "CAR-TB",
+      "status": "final",
+      "awayScore": 38,
+      "homeScore": 20,
+      "source": "https://www.panthers.com/",
+      "verifiedAt": "2026-12-01T04:30:01.664972+00:00"
     }
   ],
   "snapshots": [
@@ -1185,6 +1193,141 @@
           "homeScore": 13,
           "source": "https://www.clevelandbrowns.com/schedule/2026/",
           "verifiedAt": "2026-11-30T04:48:20.970370+00:00"
+        }
+      ]
+    },
+    {
+      "id": "snapshot-16",
+      "at": "2026-12-01T04:30:01.664972+00:00",
+      "label": "After CAR-TB 38\u201320",
+      "results": [
+        {
+          "gameId": "GB-LAR",
+          "status": "final",
+          "awayScore": 13,
+          "homeScore": 26,
+          "source": "https://www.nfl.com/games/packers-at-rams-2026-reg-12?tab=overview",
+          "verifiedAt": "2026-11-26T05:10:44.634Z"
+        },
+        {
+          "gameId": "CHI-DET",
+          "status": "final",
+          "awayScore": 39,
+          "homeScore": 35,
+          "source": "https://www.nfl.com/games/bears-at-lions-2026-reg-12",
+          "verifiedAt": "2026-11-26T22:26:00.195205+00:00"
+        },
+        {
+          "gameId": "PHI-DAL",
+          "status": "final",
+          "awayScore": 39,
+          "homeScore": 38,
+          "source": "https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12",
+          "verifiedAt": "2026-11-27T01:58:41.643697+00:00"
+        },
+        {
+          "gameId": "KC-BUF",
+          "status": "final",
+          "awayScore": 10,
+          "homeScore": 13,
+          "source": "https://www.nfl.com/games/chiefs-at-bills-2026-reg-12",
+          "verifiedAt": "2026-11-27T05:05:58.047708+00:00"
+        },
+        {
+          "gameId": "DEN-PIT",
+          "status": "final",
+          "awayScore": 5,
+          "homeScore": 27,
+          "source": "https://www.steelers.com/news/steelers-top-broncos-27-5-at-home",
+          "verifiedAt": "2026-11-27T23:18:19.092741+00:00"
+        },
+        {
+          "gameId": "ATL-MIN",
+          "status": "final",
+          "awayScore": 14,
+          "homeScore": 28,
+          "source": "https://www.vikings.com/game-day/2026/falcons-reg-week12/scoring-summary",
+          "verifiedAt": "2026-11-29T21:28:47.953557+00:00"
+        },
+        {
+          "gameId": "NO-CIN",
+          "status": "final",
+          "awayScore": 9,
+          "homeScore": 19,
+          "source": "https://www.bengals.com/game-day/2026/regular-season/week-12-saints/",
+          "verifiedAt": "2026-11-29T21:28:48.019734+00:00"
+        },
+        {
+          "gameId": "NYG-IND",
+          "status": "final",
+          "awayScore": 34,
+          "homeScore": 30,
+          "source": "https://www.giants.com/news/instant-analysis-giants-defeat-colts-34-30-notes-stats-nfl-week-12",
+          "verifiedAt": "2026-11-29T22:21:14.914274+00:00"
+        },
+        {
+          "gameId": "TEN-JAX",
+          "status": "final",
+          "awayScore": 20,
+          "homeScore": 37,
+          "source": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20",
+          "verifiedAt": "2026-11-29T22:21:14.991002+00:00"
+        },
+        {
+          "gameId": "NYJ-MIA",
+          "status": "final",
+          "awayScore": 23,
+          "homeScore": 12,
+          "source": "https://www.newyorkjets.com/game-day/2026/reg-week12/jets-at-dolphins/",
+          "verifiedAt": "2026-11-29T22:21:15.034061+00:00"
+        },
+        {
+          "gameId": "BAL-HOU",
+          "status": "final",
+          "awayScore": 23,
+          "homeScore": 26,
+          "source": "https://www.baltimoreravens.com/game-day/2026/reg-week12/ravens-at-texans/",
+          "verifiedAt": "2026-11-29T22:21:15.100304+00:00"
+        },
+        {
+          "gameId": "NE-LAC",
+          "status": "final",
+          "awayScore": 35,
+          "homeScore": 10,
+          "source": "https://www.patriots.com/schedule/",
+          "verifiedAt": "2026-11-30T01:20:35.657415+00:00"
+        },
+        {
+          "gameId": "WAS-ARI",
+          "status": "final",
+          "awayScore": 27,
+          "homeScore": 17,
+          "source": "https://www.commanders.com/schedule/",
+          "verifiedAt": "2026-11-30T01:20:35.720044+00:00"
+        },
+        {
+          "gameId": "SEA-SF",
+          "status": "final",
+          "awayScore": 17,
+          "homeScore": 20,
+          "source": "https://www.seahawks.com/schedule/",
+          "verifiedAt": "2026-11-30T01:20:35.784013+00:00"
+        },
+        {
+          "gameId": "LV-CLE",
+          "status": "final",
+          "awayScore": 16,
+          "homeScore": 13,
+          "source": "https://www.clevelandbrowns.com/schedule/2026/",
+          "verifiedAt": "2026-11-30T04:48:20.970370+00:00"
+        },
+        {
+          "gameId": "CAR-TB",
+          "status": "final",
+          "awayScore": 38,
+          "homeScore": 20,
+          "source": "https://www.panthers.com/",
+          "verifiedAt": "2026-12-01T04:30:01.664972+00:00"
         }
       ]
     }
