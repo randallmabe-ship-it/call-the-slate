@@ -37,6 +37,22 @@
     document.getElementById('signup').hidden = true;
     document.getElementById('receipt-details').textContent = 'Your Week 13 registration is saved for ' + choices.join(' and ') + '. Entry fee: $' + (result.fee_cents / 100) + ', including $' + (result.pool_cents / 100) + ' for the prize pool' + (choices.length === 2 ? 's.' : '.');
     document.getElementById('receipt-number').textContent = result.receipt;
+    const payment = document.getElementById('entry-payment');
+    if (result.fee_cents === 500 || result.fee_cents === 1000) {
+      const dollars = result.fee_cents / 100;
+      const cash = document.getElementById('cash-payment');
+      const venmo = document.getElementById('venmo-payment');
+      const query = new URLSearchParams({
+        txn: 'pay',
+        amount: dollars.toFixed(2),
+        note: 'Call The Slate Week 13 ' + result.receipt
+      });
+      cash.href = 'https://cash.app/$RandallMabe/' + dollars;
+      cash.textContent = 'Pay $' + dollars + ' with Cash App · $RandallMabe';
+      venmo.href = 'https://venmo.com/RandallMa?' + query;
+      venmo.textContent = 'Pay $' + dollars + ' with Venmo · @RandallMa';
+      payment.hidden = false;
+    }
     const confirmed = document.getElementById('confirmed');
     confirmed.hidden = false;
     confirmed.focus();

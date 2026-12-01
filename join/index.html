@@ -7,7 +7,7 @@
   <meta name="description" content="Register your team for the Huddle &amp; Havoc Week 13 football pick’em on Call The Slate.">
   <title>Week 13 registration | Call The Slate × Huddle &amp; Havoc</title>
   <link rel="stylesheet" href="./entry.css">
-  <script defer src="./signup.js?v=week13-fee5"></script>
+  <script defer src="./signup.js?v=week13-pay1"></script>
 </head>
 <body>
   <header>
@@ -44,7 +44,7 @@
               <label class="option"><input name="straight" type="checkbox" checked><span>The Weekly · $5 <small>Pick each game’s winner.</small></span></label>
               <label class="option"><input name="spread" type="checkbox"><span>Beat the Spread · $5 <small>Pick each game against the contest line.</small></span></label>
             </fieldset>
-            <p class="hint" id="entry-note">One contest is $5. Both are $10. For each contest, $4 goes to its prize pool and $1 covers administration. Registration reserves your entry. Payment and game picks are separate steps.</p>
+            <p class="hint" id="entry-note">One contest is $5. Both are $10. For each contest, $4 goes to its prize pool and $1 covers administration. Register to get your receipt and payment links for Cash App or Venmo. Submit game picks separately.</p>
             <p class="hint" id="choice-total" aria-live="polite"></p>
             <div class="ghost" aria-hidden="true"><label>Leave empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
             <p id="problem" class="error" role="alert" hidden></p>
@@ -58,6 +58,12 @@
           <p id="receipt-details"></p>
           <p class="small">Save your registration number.</p>
           <strong class="receipt" id="receipt-number"></strong>
+          <section id="entry-payment" hidden aria-labelledby="payment-heading">
+            <h3 id="payment-heading">Pay your entry fee</h3>
+            <p>Choose one payment method. Confirm Randall Mabe and the amount in the app, then include your registration number in the payment note. If you already paid, keep your receipt.</p>
+            <p><a id="cash-payment" target="_blank" rel="noopener noreferrer"></a></p>
+            <p><a id="venmo-payment" target="_blank" rel="noopener noreferrer"></a></p>
+          </section>
           <p class="status" id="receipt-next">Payment confirmation and game picks are separate steps. Keep your registration number. For the full slate, make your picks before Chiefs at Rams on December 3.</p>
           <a href="../#board">Follow this week’s House League</a>
         </div>
